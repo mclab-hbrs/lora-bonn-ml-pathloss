@@ -1,0 +1,17 @@
+[
+    {
+        "type": "readers.las",
+        "filename": "file.laz",
+        "spatialreference": "EPSG:25832"
+    },
+    {
+        "type": "writers.gdal",
+        "filename": "file.dem",
+        "resolution": 1.0,
+        "gdaldriver": "ENVI",
+        "data_type": "float32",
+        "output_type": "mean",
+        "dimension": "Z",
+        "where": "((ReturnNumber == 1 && (Classification == 2 || Classification == 17 || Classification == 20 || Classification == 1)) || (NumberOfReturns == 0 && Classification == 9))"
+    }
+]

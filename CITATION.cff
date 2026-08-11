@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software or the bundled dataset, please cite the accompanying paper (see preferred-citation) and the source measurement study (see NOTICE.md)."
+title: "LoRa Bonn ML Pathloss: companion code for 'A Systematic Sample Size Analysis of ML-Based Path Loss Prediction for LPWAN'"
+type: software
+authors:
+  - family-names: Bitterling
+    given-names: Robert
+    affiliation: "Fraunhofer FKIE, Hochschule Bonn-Rhein-Sieg"
+license: MIT
+repository-code: "https://github.com/mclab-hbrs/lora-bonn-ml-pathloss"
+keywords:
+  - LoRa
+  - LPWAN
+  - path loss
+  - propagation modeling
+  - machine learning
+  - sample size analysis
+preferred-citation:
+  type: conference-paper
+  title: "A Systematic Sample Size Analysis of ML-Based Path Loss Prediction for LPWAN"
+  authors:
+    - family-names: Bitterling
+      given-names: Robert
+      affiliation: "Fraunhofer FKIE, Hochschule Bonn-Rhein-Sieg"
+    - family-names: Nettersheim
+      given-names: Christian
+      affiliation: "Fraunhofer FKIE, Hochschule Bonn-Rhein-Sieg"
+    - family-names: Hees
+      given-names: Jörn
+      affiliation: "Hochschule Bonn-Rhein-Sieg"
+    - family-names: Rademacher
+      given-names: Michael
+      affiliation: "Fraunhofer FKIE, Hochschule Bonn-Rhein-Sieg"
+  year: 2026
+  # collection-title: "TODO proceedings name"
+  # doi: "TODO"
+  # url: "TODO arXiv or publisher URL"
+  # notes: "under review"
+references:
+  - type: conference-paper
+    title: "Path Loss in Urban LoRa Networks: A Large-Scale Measurement Study"
+    authors:
+      - family-names: Rademacher
+        given-names: Michael
+      - family-names: Linka
+        given-names: Hendrik
+      - family-names: Horstmann
+        given-names: Thorsten
+      - family-names: Henze
+        given-names: Martin
+    collection-title: "2021 IEEE 94th Vehicular Technology Conference (VTC2021-Fall)"
+    year: 2021
+    doi: "10.1109/VTC2021-Fall52928.2021.9625531"
+    notes: "arXiv:2109.07768"

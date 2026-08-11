@@ -1,0 +1,24 @@
+{
+  "experiment_name": "leave_one_gateway_out",
+  "seed": 48098087088421856123116560019681059765,
+  "timestamp": "2026-07-08T14:07:30.924199",
+  "run_directory": "src/data/results/logo_run",
+  "numpy_version": "2.1.0",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "system": "Linux",
+  "release": "6.6.87.2-microsoft-standard-WSL2",
+  "seed_bits": 128,
+  "seed_purpose": "High-entropy seed for ML experiment reproducibility",
+  "additional_params": {
+    "evaluation": "leave_one_gateway_out",
+    "n_gateways": 8,
+    "dataset_size": 64294,
+    "gateway_columns": [
+      "latitude_y",
+      "longitude_y"
+    ]
+  }
+}

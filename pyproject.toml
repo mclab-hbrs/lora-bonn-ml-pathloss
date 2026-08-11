@@ -1,0 +1,43 @@
+[project]
+name = "lora-bonn-ml-pathloss"
+version = "1.0.0"
+description = "Companion code for 'A Systematic Sample Size Analysis of ML-Based Path Loss Prediction for LPWAN'"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Robert Bitterling" },
+]
+keywords = [
+    "LoRa",
+    "LPWAN",
+    "path loss",
+    "propagation modeling",
+    "machine learning",
+    "sample size analysis",
+]
+
+dependencies = [
+    "geopy==2.4.1",
+    "ipython>=8.10",
+    "jupyterlab>=3.0",
+    "matplotlib==3.10",
+    "networkx==3.4.2",
+    "notebook==6.5.7",
+    "numpy==2.1.0",
+    "pandas==2.2.3",
+    "psutil==6.1.1",
+    "pyproj==3.7.1",
+    "rasterio==1.4.3",
+    "scikit-image==0.25.2",
+    "scikit-learn~=1.5.1",
+    "seaborn==0.13.2",
+    "shapely==2.0.7",
+    "ydf==0.9.0",
+    "more-itertools==10.7.0",
+]
+
+[tool.uv]
+# This repository is run as a set of scripts (see README's invocation contract),
+# not installed as an importable package, so uv should not try to build it.
+package = false

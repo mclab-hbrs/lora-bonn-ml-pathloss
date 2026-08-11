@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Environments (uv manages .venv from pyproject.toml + uv.lock; both are tracked) ---
+.venv/
+venv/
+env/
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- Joblib / model caches ---
+src/models/cache/
+
+# --- Windows artifacts ---
+*:Zone.Identifier
+
+# --- Large raw geodata (must be downloaded via the scripts in src/data/terrain/) ---
+src/data/terrain/dtm/
+src/data/terrain/lidar/
+
+# --- Result run directories: ignore everything, then allow-list the two bundled paper runs ---
+src/data/results/*/
+!src/data/results/sample_size_run/
+!src/data/results/logo_run/
+# Never commit large per-run train/test dumps even inside allowed dirs
+src/data/results/**/train_data_*.csv
+src/data/results/**/test_data_*.csv
+
+# --- Prepared data: ignore the large intermediate CSVs, allow-list the shipped inputs ---
+src/data/preparation/*.csv
+!src/data/preparation/lora_data_dbscan_reduced_x_y_pl.csv
+!src/data/preparation/signalserver_hash.csv
+!src/data/preparation/lora_gateways_in_bonn.csv
+
+# --- Raw measurement samples (downloaded via src/data/measurements/) ---
+src/data/measurements/samples/
+
+# --- Stray plotting outputs ---
+src/models/plots/
+src/models/**/residual/
+src/models/**/scatter/
+*.kml
